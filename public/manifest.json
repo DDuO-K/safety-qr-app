@@ -1,0 +1,9 @@
+{
+  "name": "안전모 특별교육 QR 관리 시스템",
+  "short_name": "특별교육QR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": []
+}
